@@ -1,0 +1,30 @@
+body{
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: #b28f8f;
+}
+
+#valor{
+    font-size: 40px;
+    margin: 20px;
+}
+
+button{
+    padding: 10px 20px;
+    font-size: 20px;
+    margin: 5px;
+}
+
+ul{
+    list-style: nome;
+    padding: 0;
+}
+
+li{
+   margin: 10px;
+   font-size: 18px; 
+}
+
+li button{
+    margin-left: 10px;
+}
